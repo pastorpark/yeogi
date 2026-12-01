@@ -14,7 +14,7 @@ final class SettingsWindowController {
         if window == nil {
             let hostingController = NSHostingController(rootView: SettingsView(store: store))
             let window = NSWindow(contentViewController: hostingController)
-            window.title = "QuickFiles 설정"
+            window.title = "여기 설정"
             window.styleMask = [.titled, .closable, .miniaturizable]
             window.isReleasedWhenClosed = false
             window.setContentSize(NSSize(width: 680, height: 480))

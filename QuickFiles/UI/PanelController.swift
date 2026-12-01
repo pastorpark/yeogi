@@ -310,7 +310,7 @@ final class PanelController: NSObject, ObservableObject, NSWindowDelegate {
         guard let preview = QLPreviewPanel.shared() else { previewPhase = .closed; panel.wantsPreviewControl = false; return }
         preview.makeKeyAndOrderFront(nil)             // Quick Look discovers its controller HERE (accepts → begin)
         guard (preview.currentController as AnyObject?) === panel else {
-            NSLog("QuickFiles: Quick Look did not pick the quick panel as controller")
+            NSLog("Yeogi: Quick Look did not pick the quick panel as controller")
             preview.orderOut(nil)
             previewPhase = .closed
             panel.wantsPreviewControl = false

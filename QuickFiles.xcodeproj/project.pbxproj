@@ -40,7 +40,7 @@
 		A1B2C3D4E5F6010000000010 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A1B2C3D4E5F6010000000011 /* FileSystemEventMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileSystemEventMonitor.swift; sourceTree = "<group>"; };
 		A1B2C3D4E5F6010000000012 /* LaunchAtLoginController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLoginController.swift; sourceTree = "<group>"; };
-		A1B2C3D4E5F6030000000001 /* QuickFiles.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuickFiles.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D4E5F6030000000001 /* 여기.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "여기.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A1B2C3D4E5F6010000000013 /* SelectionModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionModel.swift; sourceTree = "<group>"; };
 		A1B2C3D4E5F6010000000014 /* PanelViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelViewModel.swift; sourceTree = "<group>"; };
 		A1B2C3D4E5F6010000000015 /* TileInteractionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TileInteractionView.swift; sourceTree = "<group>"; };
@@ -120,7 +120,7 @@
 		A1B2C3D4E5F6050000000006 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				A1B2C3D4E5F6030000000001 /* QuickFiles.app */,
+				A1B2C3D4E5F6030000000001 /* 여기.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -135,6 +135,7 @@
 				A1B2C3D4E5F6040000000002 /* Sources */,
 				A1B2C3D4E5F6040000000001 /* Frameworks */,
 				A1B2C3D4E5F6040000000003 /* Resources */,
+				A1B2C3D4E5F6040000000004 /* Normalize executable name */,
 			);
 			buildRules = (
 			);
@@ -142,7 +143,7 @@
 			);
 			name = QuickFiles;
 			productName = QuickFiles;
-			productReference = A1B2C3D4E5F6030000000001 /* QuickFiles.app */;
+			productReference = A1B2C3D4E5F6030000000001 /* 여기.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -188,6 +189,30 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A1B2C3D4E5F6040000000004 /* Normalize executable name */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "Normalize executable name";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# codesign only recognises a decomposed (NFD) Hangul main executable name; Xcode writes it composed (NFC).\nset -e\nNFD_NAME=$(printf '%s' \"${EXECUTABLE_NAME}\" | /usr/bin/iconv -f UTF-8 -t UTF-8-MAC)\nif [ \"${NFD_NAME}\" != \"${EXECUTABLE_NAME}\" ]; then\n  MACOS_DIR=\"${TARGET_BUILD_DIR}/${EXECUTABLE_FOLDER_PATH}\"\n  if [ -f \"${MACOS_DIR}/${EXECUTABLE_NAME}\" ]; then\n    /bin/mv \"${MACOS_DIR}/${EXECUTABLE_NAME}\" \"${MACOS_DIR}/.exe-rename.tmp\"\n    /bin/mv \"${MACOS_DIR}/.exe-rename.tmp\" \"${MACOS_DIR}/${NFD_NAME}\"\n  fi\n  /usr/libexec/PlistBuddy -c \"Set :CFBundleExecutable ${NFD_NAME}\" \"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}\"\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		A1B2C3D4E5F6040000000002 /* Sources */ = {
@@ -312,13 +337,15 @@
 				DEVELOPMENT_TEAM = M8D4JD249A;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = QuickFiles;
+				INFOPLIST_KEY_CFBundleDisplayName = "여기";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.clztogod.quickfiles.app;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				PRODUCT_MODULE_NAME = Yeogi;
+				PRODUCT_NAME = "여기";
 				SWIFT_VERSION = 5.0;
 				WRAPPER_EXTENSION = app;
 			};
@@ -334,13 +361,15 @@
 				DEVELOPMENT_TEAM = M8D4JD249A;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = QuickFiles;
+				INFOPLIST_KEY_CFBundleDisplayName = "여기";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.clztogod.quickfiles.app;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				PRODUCT_MODULE_NAME = Yeogi;
+				PRODUCT_NAME = "여기";
 				SWIFT_VERSION = 5.0;
 				WRAPPER_EXTENSION = app;
 			};

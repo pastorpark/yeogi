@@ -50,12 +50,12 @@ struct SettingsView: View {
         VStack(alignment: .leading, spacing: 16) {
             SettingsPageHeader(
                 title: "일반",
-                subtitle: "QuickFiles의 시작 동작을 관리합니다.",
+                subtitle: "‘여기’의 시작 동작을 관리합니다.",
                 systemImage: "slider.horizontal.3"
             )
 
             Toggle(
-                "로그인 시 QuickFiles 자동 실행",
+                "로그인할 때 ‘여기’ 자동 실행",
                 isOn: Binding(
                     get: { launchAtLogin.isEnabled },
                     set: { launchAtLogin.setEnabled($0) }
@@ -71,7 +71,7 @@ struct SettingsView: View {
             .background(Color.secondary.opacity(0.055), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
 
             if launchAtLogin.requiresApproval {
-                Label("시스템 설정에서 QuickFiles 실행을 허용해야 합니다.", systemImage: "exclamationmark.triangle")
+                Label("시스템 설정에서 ‘여기’ 실행을 허용해야 합니다.", systemImage: "exclamationmark.triangle")
                     .font(.callout)
                     .foregroundStyle(.orange)
 
@@ -87,14 +87,6 @@ struct SettingsView: View {
             }
 
             Spacer()
-
-            // Flaticon free license: attribution with a link is required.
-            HStack(spacing: 4) {
-                Text("앱 아이콘:")
-                Link("종이 아이콘 제작자: Wyasa.Design - Flaticon", destination: URL(string: "https://www.flaticon.com/kr/free-icons/")!)
-            }
-            .font(.caption)
-            .foregroundStyle(.secondary)
         }
         .padding(20)
         .onAppear {

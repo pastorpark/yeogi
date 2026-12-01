@@ -38,6 +38,7 @@ final class SettingsStore: ObservableObject {
 
     init() {
         let appSupport = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first!
+            // Kept as "QuickFiles" (the app's former name) so existing settings survive the rename to 여기 (Yeogi).
             .appendingPathComponent("QuickFiles", isDirectory: true)
         try? FileManager.default.createDirectory(at: appSupport, withIntermediateDirectories: true)
         self.fileURL = appSupport.appendingPathComponent("settings.json")
@@ -183,9 +184,9 @@ final class SettingsStore: ObservableObject {
             .appendingPathComponent("settings.backup-\(formatter.string(from: Date())).json")
         do {
             try manager.copyItem(at: fileURL, to: backupURL)
-            NSLog("QuickFiles: unreadable settings.json backed up to \(backupURL.path)")
+            NSLog("Yeogi: unreadable settings.json backed up to \(backupURL.path)")
         } catch {
-            NSLog("QuickFiles: failed to back up unreadable settings.json: \(error)")
+            NSLog("Yeogi: failed to back up unreadable settings.json: \(error)")
         }
     }
 

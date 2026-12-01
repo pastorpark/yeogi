@@ -97,7 +97,7 @@ final class HotKeyController {
         )
 
         guard handlerStatus == noErr else {
-            NSLog("QuickFiles hotkey handler install failed: \(handlerStatus)")
+            NSLog("Yeogi hotkey handler install failed: \(handlerStatus)")
             return false
         }
 
@@ -112,7 +112,7 @@ final class HotKeyController {
         )
 
         if registerStatus != noErr {
-            NSLog("QuickFiles Carbon hotkey registration failed: \(registerStatus)")
+            NSLog("Yeogi Carbon hotkey registration failed: \(registerStatus)")
             if let eventHandler {
                 RemoveEventHandler(eventHandler)
                 self.eventHandler = nil

@@ -27,7 +27,7 @@ struct FileSystemChange: Sendable {
 final class FileSystemEventMonitor: @unchecked Sendable {
     typealias Handler = @Sendable ([FileSystemChange], Bool) -> Void
 
-    private let queue = DispatchQueue(label: "QuickFiles.FileEvents", qos: .utility)
+    private let queue = DispatchQueue(label: "Yeogi.FileEvents", qos: .utility)
     private var stream: FSEventStreamRef?
     private var handler: Handler?
     private var pendingFlagsByPath: [String: UInt32] = [:]
