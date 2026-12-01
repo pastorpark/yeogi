@@ -27,17 +27,17 @@
 
 ## 실행 방법
 
-Xcode 프로젝트와 소스 폴더는 이전 이름(QuickFiles)을 그대로 쓰고, 빌드 결과물은 `여기.app`(실행 파일 ‘여기’, Swift 모듈 이름과 영문 표기가 필요한 곳은 `Yeogi`)입니다.
+화면에 보이는 이름, 앱 파일, 실행 파일은 ‘여기’(`여기.app`)이고, 영문 표기가 필요한 곳(Xcode 프로젝트·스킴, 소스 폴더, Swift 모듈, 저장소, DMG 파일)은 `Yeogi`를 씁니다.
 
-1. Xcode에서 `QuickFiles.xcodeproj`를 엽니다.
-2. `QuickFiles` scheme을 선택합니다.
+1. Xcode에서 `Yeogi.xcodeproj`를 엽니다.
+2. `Yeogi` scheme을 선택합니다.
 3. Run을 실행합니다.
 4. 메뉴 막대의 ‘여기’ 아이콘을 클릭하거나 `Command + Shift + /`를 눌러 패널을 엽니다.
 
 터미널에서 빌드하려면 다음 명령을 사용할 수 있습니다. 다중 선택 규칙 테스트는 저장소 루트에서 `swift test`로 실행합니다.
 
 ```sh
-xcodebuild -project QuickFiles.xcodeproj -scheme QuickFiles -configuration Debug build
+xcodebuild -project Yeogi.xcodeproj -scheme Yeogi -configuration Debug build
 ```
 
 ## 사용 방법
@@ -124,8 +124,8 @@ xcodebuild -project QuickFiles.xcodeproj -scheme QuickFiles -configuration Debug
 ## 프로젝트 구조
 
 ```text
-QuickFiles/
-  QuickFilesApp.swift                    앱 진입점, 메뉴 막대 구성
+Yeogi/
+  YeogiApp.swift                         앱 진입점, 메뉴 막대 구성
   Models/
     AppModels.swift                      파일 항목, 북마크, 폴더 규칙, 단축키 모델
     SelectionModel.swift                 Finder 방식 다중 선택 규칙 (AppKit 의존 없음)
@@ -147,9 +147,9 @@ QuickFiles/
     SettingsWindowController.swift       설정 창 관리
   Assets.xcassets/                       앱 아이콘, 메뉴 막대 아이콘 에셋
 Design/AppIcon/                          아이콘 원본과 생성 스크립트
-Tests/QuickFilesCoreTests/               선택·이동 계획·그리드 이동 단위 테스트
+Tests/YeogiCoreTests/                    선택·이동 계획·그리드 이동 단위 테스트
 Package.swift                            테스트 실행용 Swift 패키지 (`swift test`)
-QuickFiles.xcodeproj/                    Xcode 프로젝트
+Yeogi.xcodeproj/                         Xcode 프로젝트
 ```
 
 ## 구현 메모

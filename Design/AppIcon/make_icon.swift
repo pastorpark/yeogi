@@ -158,14 +158,14 @@ func write(_ rep: NSBitmapImageRep, to url: URL) {
 }
 
 let root = URL(fileURLWithPath: FileManager.default.currentDirectoryPath)
-let appIconSet = root.appendingPathComponent("QuickFiles/Assets.xcassets/AppIcon.appiconset")
-let menuBarSet = root.appendingPathComponent("QuickFiles/Assets.xcassets/MenuBarIcon.imageset")
+let appIconSet = root.appendingPathComponent("Yeogi/Assets.xcassets/AppIcon.appiconset")
+let menuBarSet = root.appendingPathComponent("Yeogi/Assets.xcassets/MenuBarIcon.imageset")
 let previewDir = root.appendingPathComponent("Design/AppIcon")
 
 let slots: [(String, Int)] = [
     ("icon_16x16.png", 16), ("icon_16x16@2x.png", 32), ("icon_32x32.png", 32), ("icon_32x32@2x.png", 64),
     ("icon_128x128.png", 128), ("icon_128x128@2x.png", 256), ("icon_256x256.png", 256), ("icon_256x256@2x.png", 512),
-    ("icon_512x512.png", 512), ("quickfiles.png", 1024)
+    ("icon_512x512.png", 512), ("yeogi.png", 1024)
 ]
 for (file, px) in slots { write(render(pixelSize: px, style: .appIcon), to: appIconSet.appendingPathComponent(file)) }
 write(render(pixelSize: 18, style: .template), to: menuBarSet.appendingPathComponent("menubar.png"))

@@ -1,5 +1,5 @@
 import XCTest
-@testable import QuickFilesCore
+@testable import YeogiCore
 
 final class MovePlannerTests: XCTestCase {
 

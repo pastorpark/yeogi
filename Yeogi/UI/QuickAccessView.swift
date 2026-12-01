@@ -33,7 +33,7 @@ struct QuickAccessView: View {
         .frame(width: QuickAccessLayout.panelWidth)
         .frame(minHeight: QuickAccessLayout.minPanelHeight, maxHeight: .infinity)
         .background(.regularMaterial)
-        .tint(QuickFilesTheme.accent)
+        .tint(YeogiTheme.accent)
         .background(
             KeyEventView { event in
                 handleKeyEvent(event)
@@ -135,7 +135,7 @@ struct QuickAccessView: View {
                     VStack(spacing: 6) {
                         Image(systemName: model.snapshot.isSearching ? "magnifyingglass" : "clock")
                             .font(.system(size: 24, weight: .medium))
-                            .foregroundStyle(QuickFilesTheme.accent)
+                            .foregroundStyle(YeogiTheme.accent)
                         Text(model.snapshot.isSearching ? "검색 결과가 없습니다" : "표시할 변경 파일이 없습니다")
                             .font(.system(size: 14, weight: .semibold, design: .rounded))
                         Text("검색 폴더와 제외 폴더는 설정에서 관리할 수 있습니다.")
@@ -155,7 +155,7 @@ struct QuickAccessView: View {
             HStack {
                 Label("북마크", systemImage: "bookmark.fill")
                     .font(.system(size: 12, weight: .semibold, design: .rounded))
-                    .foregroundStyle(QuickFilesTheme.accent)
+                    .foregroundStyle(YeogiTheme.accent)
                 Text("\(model.snapshot.bookmarkItems.count)")
                     .font(.system(size: 10, weight: .bold, design: .rounded))
                     .foregroundStyle(.secondary)
@@ -191,7 +191,7 @@ struct QuickAccessView: View {
                             VStack(spacing: 7) {
                                 Image(systemName: "plus")
                                     .font(.system(size: 16, weight: .semibold))
-                                    .foregroundStyle(QuickFilesTheme.accent)
+                                    .foregroundStyle(YeogiTheme.accent)
                                     .frame(width: 42, height: 42)
                                     .background(Color.accentColor.opacity(0.1))
                                     .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
@@ -603,15 +603,15 @@ private struct FileTile: View {
             RoundedRectangle(cornerRadius: 13, style: .continuous)
                 .stroke(borderColor, lineWidth: isSelected ? 1.5 : 1)
         }
-        .shadow(color: isSelected ? QuickFilesTheme.accent.opacity(0.14) : .clear, radius: 7, y: 2)
+        .shadow(color: isSelected ? YeogiTheme.accent.opacity(0.14) : .clear, radius: 7, y: 2)
     }
 
     private var borderColor: Color {
         if isSelected {
-            return QuickFilesTheme.accent.opacity(0.65)
+            return YeogiTheme.accent.opacity(0.65)
         }
         if isFocused {
-            return QuickFilesTheme.accent.opacity(0.45)
+            return YeogiTheme.accent.opacity(0.45)
         }
         return .clear
     }
@@ -620,7 +620,7 @@ private struct FileTile: View {
     private var tileBackground: some View {
         if isSelected {
             RoundedRectangle(cornerRadius: 13, style: .continuous)
-                .fill(QuickFilesTheme.accent.opacity(0.16))
+                .fill(YeogiTheme.accent.opacity(0.16))
         } else {
             RoundedRectangle(cornerRadius: 13, style: .continuous)
                 .fill(Color(nsColor: .controlBackgroundColor).opacity(0.38))
@@ -640,7 +640,7 @@ private struct BookmarkTile: View {
                 .overlay(alignment: .topTrailing) {
                     Image(systemName: "bookmark.fill")
                         .font(.system(size: 9, weight: .bold))
-                        .foregroundStyle(QuickFilesTheme.accent)
+                        .foregroundStyle(YeogiTheme.accent)
                         .shadow(color: .black.opacity(0.25), radius: 1, y: 1)
                 }
 
@@ -663,10 +663,10 @@ private struct BookmarkTile: View {
 
     private var borderColor: Color {
         if isSelected {
-            return QuickFilesTheme.accent.opacity(0.65)
+            return YeogiTheme.accent.opacity(0.65)
         }
         if isFocused {
-            return QuickFilesTheme.accent.opacity(0.45)
+            return YeogiTheme.accent.opacity(0.45)
         }
         return .clear
     }
@@ -675,14 +675,14 @@ private struct BookmarkTile: View {
     private var tileBackground: some View {
         if isSelected {
             RoundedRectangle(cornerRadius: 11, style: .continuous)
-                .fill(QuickFilesTheme.accent.opacity(0.16))
+                .fill(YeogiTheme.accent.opacity(0.16))
         } else {
             Color.clear
         }
     }
 }
 
-private enum QuickFilesTheme {
+private enum YeogiTheme {
     static let accent = Color.accentColor
 }
 

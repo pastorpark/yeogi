@@ -17,8 +17,8 @@
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "A1B2C3D4E5F6060000000001"
                BuildableName = "여기.app"
-               BlueprintName = "QuickFiles"
-               ReferencedContainer = "container:QuickFiles.xcodeproj">
+               BlueprintName = "Yeogi"
+               ReferencedContainer = "container:Yeogi.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -45,8 +45,8 @@
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A1B2C3D4E5F6060000000001"
             BuildableName = "여기.app"
-            BlueprintName = "QuickFiles"
-            ReferencedContainer = "container:QuickFiles.xcodeproj">
+            BlueprintName = "Yeogi"
+            ReferencedContainer = "container:Yeogi.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -62,8 +62,8 @@
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A1B2C3D4E5F6060000000001"
             BuildableName = "여기.app"
-            BlueprintName = "QuickFiles"
-            ReferencedContainer = "container:QuickFiles.xcodeproj">
+            BlueprintName = "Yeogi"
+            ReferencedContainer = "container:Yeogi.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

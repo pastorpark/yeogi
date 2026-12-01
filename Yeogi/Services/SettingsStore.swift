@@ -157,7 +157,7 @@ final class SettingsStore: ObservableObject {
     }
 
     /// Resolves stored bookmark data, regenerating it when the system reports it as stale
-    /// so the refreshed data can be persisted. QuickFiles is not sandboxed, so the bookmarks
+    /// so the refreshed data can be persisted. The app is not sandboxed, so the bookmarks
     /// are used to follow moved/renamed items, not to obtain security-scoped access.
     private static func resolveBookmark(_ bookmarkData: Data?) -> (URL, Data?)? {
         guard let bookmarkData else { return nil }

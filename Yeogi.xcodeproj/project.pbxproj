@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A1B2C3D4E5F6020000000001 /* QuickFilesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6010000000001 /* QuickFilesApp.swift */; };
+		A1B2C3D4E5F6020000000001 /* YeogiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6010000000001 /* YeogiApp.swift */; };
 		A1B2C3D4E5F6020000000002 /* AppModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6010000000002 /* AppModels.swift */; };
 		A1B2C3D4E5F6020000000003 /* HotKeyController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6010000000003 /* HotKeyController.swift */; };
 		A1B2C3D4E5F6020000000004 /* RecentFileScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6010000000004 /* RecentFileScanner.swift */; };
@@ -28,7 +28,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		A1B2C3D4E5F6010000000001 /* QuickFilesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFilesApp.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6010000000001 /* YeogiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YeogiApp.swift; sourceTree = "<group>"; };
 		A1B2C3D4E5F6010000000002 /* AppModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModels.swift; sourceTree = "<group>"; };
 		A1B2C3D4E5F6010000000003 /* HotKeyController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeyController.swift; sourceTree = "<group>"; };
 		A1B2C3D4E5F6010000000004 /* RecentFileScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentFileScanner.swift; sourceTree = "<group>"; };
@@ -63,21 +63,21 @@
 		A1B2C3D4E5F6050000000001 = {
 			isa = PBXGroup;
 			children = (
-				A1B2C3D4E5F6050000000002 /* QuickFiles */,
+				A1B2C3D4E5F6050000000002 /* Yeogi */,
 				A1B2C3D4E5F6050000000006 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		A1B2C3D4E5F6050000000002 /* QuickFiles */ = {
+		A1B2C3D4E5F6050000000002 /* Yeogi */ = {
 			isa = PBXGroup;
 			children = (
-				A1B2C3D4E5F6010000000001 /* QuickFilesApp.swift */,
+				A1B2C3D4E5F6010000000001 /* YeogiApp.swift */,
 				A1B2C3D4E5F6010000000010 /* Assets.xcassets */,
 				A1B2C3D4E5F6050000000003 /* Models */,
 				A1B2C3D4E5F6050000000004 /* Services */,
 				A1B2C3D4E5F6050000000005 /* UI */,
 			);
-			path = QuickFiles;
+			path = Yeogi;
 			sourceTree = "<group>";
 		};
 		A1B2C3D4E5F6050000000003 /* Models */ = {
@@ -128,9 +128,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A1B2C3D4E5F6060000000001 /* QuickFiles */ = {
+		A1B2C3D4E5F6060000000001 /* Yeogi */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A1B2C3D4E5F6070000000002 /* Build configuration list for PBXNativeTarget "QuickFiles" */;
+			buildConfigurationList = A1B2C3D4E5F6070000000002 /* Build configuration list for PBXNativeTarget "Yeogi" */;
 			buildPhases = (
 				A1B2C3D4E5F6040000000002 /* Sources */,
 				A1B2C3D4E5F6040000000001 /* Frameworks */,
@@ -141,8 +141,8 @@
 			);
 			dependencies = (
 			);
-			name = QuickFiles;
-			productName = QuickFiles;
+			name = Yeogi;
+			productName = Yeogi;
 			productReference = A1B2C3D4E5F6030000000001 /* 여기.app */;
 			productType = "com.apple.product-type.application";
 		};
@@ -161,7 +161,7 @@
 					};
 				};
 			};
-			buildConfigurationList = A1B2C3D4E5F6070000000001 /* Build configuration list for PBXProject "QuickFiles" */;
+			buildConfigurationList = A1B2C3D4E5F6070000000001 /* Build configuration list for PBXProject "Yeogi" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -174,7 +174,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A1B2C3D4E5F6060000000001 /* QuickFiles */,
+				A1B2C3D4E5F6060000000001 /* Yeogi */,
 			);
 		};
 /* End PBXProject section */
@@ -225,7 +225,7 @@
 				A1B2C3D4E5F6020000000015 /* TileInteractionView.swift in Sources */,
 				A1B2C3D4E5F6020000000014 /* PanelViewModel.swift in Sources */,
 				A1B2C3D4E5F6020000000013 /* SelectionModel.swift in Sources */,
-				A1B2C3D4E5F6020000000001 /* QuickFilesApp.swift in Sources */,
+				A1B2C3D4E5F6020000000001 /* YeogiApp.swift in Sources */,
 				A1B2C3D4E5F6020000000002 /* AppModels.swift in Sources */,
 				A1B2C3D4E5F6020000000003 /* HotKeyController.swift in Sources */,
 				A1B2C3D4E5F6020000000004 /* RecentFileScanner.swift in Sources */,
@@ -333,7 +333,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_TEAM = M8D4JD249A;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -341,7 +341,7 @@
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				MARKETING_VERSION = 1.2;
+				MARKETING_VERSION = 1.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.clztogod.quickfiles.app;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				PRODUCT_MODULE_NAME = Yeogi;
@@ -357,7 +357,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_TEAM = M8D4JD249A;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -365,7 +365,7 @@
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				MARKETING_VERSION = 1.2;
+				MARKETING_VERSION = 1.3;
 				PRODUCT_BUNDLE_IDENTIFIER = com.clztogod.quickfiles.app;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				PRODUCT_MODULE_NAME = Yeogi;
@@ -378,7 +378,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A1B2C3D4E5F6070000000001 /* Build configuration list for PBXProject "QuickFiles" */ = {
+		A1B2C3D4E5F6070000000001 /* Build configuration list for PBXProject "Yeogi" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A1B2C3D4E5F6080000000001 /* Debug */,
@@ -387,7 +387,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A1B2C3D4E5F6070000000002 /* Build configuration list for PBXNativeTarget "QuickFiles" */ = {
+		A1B2C3D4E5F6070000000002 /* Build configuration list for PBXNativeTarget "Yeogi" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A1B2C3D4E5F6080000000003 /* Debug */,
